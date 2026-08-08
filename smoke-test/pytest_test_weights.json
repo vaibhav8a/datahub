@@ -1760,8 +1760,8 @@
     "duration": "83.069s"
   },
   {
-    "testId": "tests.openapi.v1.test_tracking::test_tracking_api_elasticsearch",
-    "duration": "19.676s"
+    "testId": "tests.openapi.v1.test_tracking::test_tracking_api_usage_sot",
+    "duration": "20.636s"
   },
   {
     "testId": "tests.openapi.v1.test_tracking::test_tracking_api_kafka",
